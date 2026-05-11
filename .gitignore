@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+reporting.db
+
+# Reports & Charts
+reports/*.pdf
+reports/*.pptx
+charts/*.png
+
+# IDEs
+.vscode/
+.idea/
